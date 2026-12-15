@@ -21,8 +21,7 @@ export interface Editor {
 
 export const editors: Editor[] = [
   {
-    name: "Dr. Hafiz Muhammad Attaullah",
-    position: "Cyber Security Consultant & Researcher",
+    name: "Hafiz Muhammad Attaullah",
     affiliation: "NanoTechx Inc. and Faculty of Computing and Informatics, Multimedia University, Malaysia",
     email: "h.m.attaullah1@gmail.com",
     initials: "HMA",
@@ -30,8 +29,7 @@ export const editors: Editor[] = [
       "Hafiz Muhammad Attaullah (Senior Member, IEEE) is an AISecOps, and future wireless security researcher currently affiliated with the Faculty of Computing and Informatics at Multimedia University (Universiti Telekom), Cyberjaya, Malaysia, specializing in cybersecurity, AI-driven security, and network defense. He has over seven years of professional experience in penetration testing and security assessment for multinational organizations, with research and applied expertise in SecOps, UAV network security, and the integration of Artificial Intelligence in cybersecurity systems. He has developed multiple award-winning cybersecurity solutions supported by national innovation programs and has a strong focus on secure intelligent systems and emerging cyber-physical infrastructures. He is ranked among the top global security researchers on HackerOne (36th globally) and is an active Senior Member of IEEE, Microsoft MVP, and Community Lead for Cisco Community. He is also a regular reviewer for leading journals, including IEEE Transactions on Consumer Electronics, IEEE Transactions on Green Communications and Networking, IEEE Transactions on Network and Service Management, IEEE Network Magazine, and Springer Wireless Networks and other Springer Nature journals. He also serves as a Guest Editor for reputed Elsevier and IEEE journals, including Engineering Applications of Artificial Intelligence (EAAI), and other leading venues. He has also contributed to the academic community as an editor, session chair, and Technical Program Committee chair in international conferences, including ICETI, IEEE International Conference on Communications, and DIFCON. His research interests include future wireless security, Agentic and Cognitive AI for Security, Intelligent Threat Detection, Secure IoT and Wireless Networks, UAV Network Security, AI-Driven Cyber Defense, Privacy and Trustworthy AI, and Autonomous Security Systems.",
   },
   {
-    name: "Prof. Dr. Al-Sakib Khan Pathan",
-    position: "Professor",
+    name: "Al-Sakib Khan Pathan",
     affiliation: "Department of Computer Science and Engineering, United International University, Bangladesh",
     email: "sakib.pathan@gmail.com",
     initials: "AKP",
