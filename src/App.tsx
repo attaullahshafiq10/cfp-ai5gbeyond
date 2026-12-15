@@ -297,7 +297,7 @@ const App = () => {
             </p>
 
             <div className="mt-4 flex flex-wrap justify-center gap-4">
-              <Mark sub={`${series} • Indexed on SpringerLink`}>{publisher}</Mark>
+              <Mark sub={series}>{publisher}</Mark>
             </div>
 
             <div className="mt-6 flex flex-wrap gap-3 justify-center">
