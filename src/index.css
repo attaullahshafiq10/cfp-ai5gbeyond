@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 97%;
+    --foreground: 0 0% 9%;
+    --muted: 0 0% 92%;
+    --muted-foreground: 0 0% 36%;
+    --border: 0 0% 80%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --cyber-surface: 0 0% 100%;
+  }
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 94%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 66%;
+    --border: 0 0% 24%;
+    --primary: 0 0% 94%;
+    --primary-foreground: 0 0% 9%;
+    --cyber-surface: 0 0% 10%;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100vh;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .animate-fade-in { animation: none !important; }
+  }
+}
+
+@layer components {
+  .news-serif { font-family: "Playfair Display", Georgia, "Times New Roman", serif; }
+  .ink-shadow { text-shadow: 1px 1px 0 hsl(var(--muted-foreground) / 0.22); }
+
+  .paper-texture { position: relative; overflow: hidden; }
+
+  .drop-cap::first-letter {
+    float: left;
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+    font-size: 3.1em;
+    line-height: 0.85;
+    padding: 0.08em 0.5rem 0 0;
+    color: hsl(var(--foreground));
+  }
+
+  .pull-quote {
+    border-left: 3px solid hsl(var(--foreground));
+    padding: 0.25rem 0 0.25rem 1rem;
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: hsl(var(--foreground) / 0.85);
+  }
+
+  .newspaper-rule {
+    height: 0;
+    border-top: 4px double hsl(var(--border));
+  }
+
+  /* Decorative newspaper background */
+  .paper-fold {
+    position: absolute;
+    top: 0; right: 0;
+    width: 160px; height: 160px;
+    background: linear-gradient(225deg, hsl(var(--muted)) 0%, hsl(var(--muted)) 45%, transparent 46%);
+    opacity: 0.7;
+  }
+  .halftone-corner {
+    position: absolute;
+    width: 340px; height: 340px;
+    background-image: radial-gradient(hsl(var(--foreground) / 0.55) 1.2px, transparent 1.6px);
+    background-size: 10px 10px;
+    opacity: 0.12;
+  }
+  .halftone-top-left {
+    top: 0; left: 0;
+    -webkit-mask-image: radial-gradient(circle at 0 0, #000 0%, transparent 70%);
+            mask-image: radial-gradient(circle at 0 0, #000 0%, transparent 70%);
+  }
+  .halftone-bottom-right {
+    bottom: 0; right: 0;
+    -webkit-mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 70%);
+            mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 70%);
+  }
+  .paper-grain {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(hsl(var(--foreground) / 0.8) 1px, transparent 1px),
+      repeating-linear-gradient(45deg, transparent, transparent 35px, hsl(var(--muted-foreground) / 0.5) 35px, hsl(var(--muted-foreground) / 0.5) 36px);
+    background-size: 16px 16px, auto;
+    opacity: 0.05;
+  }
+}
