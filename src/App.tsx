@@ -275,9 +275,16 @@ const App = () => {
                 {copy.badge}
               </span>
             </div>
-            <span className="inline-block rounded border border-border bg-muted/50 px-3 py-1 text-[11px] tracking-wide text-muted-foreground">
-              Springer Nature Edited Volume
-            </span>
+            <div className="inline-flex flex-col items-center gap-2">
+              <span className="inline-block rounded-md bg-white px-4 py-2 shadow-sm ring-1 ring-border">
+                <img
+                  src="/springer-nature-logo.png"
+                  alt="Springer Nature"
+                  className="h-6 sm:h-7 w-auto"
+                />
+              </span>
+              <span className="text-[11px] uppercase tracking-widest text-muted-foreground">Edited Volume</span>
+            </div>
             <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight news-serif ink-shadow">
               Call for Book Chapters
             </h1>
