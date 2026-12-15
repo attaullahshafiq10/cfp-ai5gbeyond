@@ -21,7 +21,7 @@ export interface Editor {
 
 export const editors: Editor[] = [
   {
-    name: "Hafiz Muhammad Attaullah",
+    name: "Dr. Hafiz Muhammad Attaullah",
     position: "Cyber Security Consultant & Researcher",
     affiliation: "NanoTechx Inc. and Faculty of Computing and Informatics, Multimedia University, Malaysia",
     email: "h.m.attaullah1@gmail.com",
