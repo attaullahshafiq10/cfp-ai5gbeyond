@@ -111,7 +111,9 @@ function RuleBlock({ group }: { group: RuleGroup }) {
 function Mark({ children, sub }: { children: string; sub?: string }) {
   return (
     <div className="flex h-16 min-w-[11rem] flex-col items-center justify-center rounded-md border border-foreground/40 bg-cyber-surface px-5">
-      <span className="news-serif text-xl font-bold leading-tight">{children}</span>
+      <span className="rounded bg-white px-2 py-1">
+        <img src="/springer-nature-logo.png" alt={children} className="h-5 w-auto" />
+      </span>
       {sub && <span className="text-xs text-muted-foreground">{sub}</span>}
     </div>
   );
@@ -275,16 +277,9 @@ const App = () => {
                 {copy.badge}
               </span>
             </div>
-            <div className="inline-flex flex-col items-center gap-2">
-              <span className="inline-block rounded-md bg-white px-4 py-2 shadow-sm ring-1 ring-border">
-                <img
-                  src="/springer-nature-logo.png"
-                  alt="Springer Nature"
-                  className="h-6 sm:h-7 w-auto"
-                />
-              </span>
-              <span className="text-[11px] uppercase tracking-widest text-muted-foreground">Edited Volume</span>
-            </div>
+            <span className="inline-block rounded border border-border bg-muted/50 px-3 py-1 text-[11px] tracking-wide text-muted-foreground">
+              Edited Volume
+            </span>
             <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight news-serif ink-shadow">
               Call for Book Chapters
             </h1>
@@ -302,8 +297,7 @@ const App = () => {
             </p>
 
             <div className="mt-4 flex flex-wrap justify-center gap-4">
-              <Mark sub={series}>{publisher}</Mark>
-              <Mark sub="Indexed on SpringerLink">SpringerLink</Mark>
+              <Mark sub={`${series} • Indexed on SpringerLink`}>{publisher}</Mark>
             </div>
 
             <div className="mt-6 flex flex-wrap gap-3 justify-center">
