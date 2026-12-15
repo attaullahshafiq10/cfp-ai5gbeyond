@@ -22,6 +22,7 @@ export interface Editor {
 export const editors: Editor[] = [
   {
     name: "Hafiz Muhammad Attaullah",
+    position: "",
     affiliation: "NanoTechx Inc. and Faculty of Computing and Informatics, Multimedia University, Malaysia",
     email: "h.m.attaullah1@gmail.com",
     initials: "HMA",
@@ -30,6 +31,7 @@ export const editors: Editor[] = [
   },
   {
     name: "Al-Sakib Khan Pathan",
+    position: "",
     affiliation: "Department of Computer Science and Engineering, United International University, Bangladesh",
     email: "sakib.pathan@gmail.com",
     initials: "AKP",
