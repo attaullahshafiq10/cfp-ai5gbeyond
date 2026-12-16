@@ -23,7 +23,7 @@ export const editors: Editor[] = [
   {
     name: "Hafiz Muhammad Attaullah",
     position: "",
-    affiliation: "NanoTechx Inc. and Faculty of Computing and Informatics, Multimedia University, Malaysia",
+    affiliation: "NanoTechx Inc. and Multimedia University, Malaysia",
     email: "h.m.attaullah1@gmail.com",
     initials: "HMA",
     biography:
@@ -32,7 +32,7 @@ export const editors: Editor[] = [
   {
     name: "Al-Sakib Khan Pathan",
     position: "",
-    affiliation: "Department of Computer Science and Engineering, United International University, Bangladesh",
+    affiliation: "United International University, Bangladesh",
     email: "sakib.pathan@gmail.com",
     initials: "AKP",
     biography:
